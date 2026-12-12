@@ -1,5 +1,10 @@
 # Cavida Store
 
+## 0.2.13
+
+- Detach the root domain from the store and remove the root-to-store redirects.
+- Use the store subdomain directly for the Discord OAuth callback.
+
 ## 0.2.12
 
 - Move the storefront, documentation, account pages and checkout to tebex.cavida.store.
