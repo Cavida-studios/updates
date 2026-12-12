@@ -1,10 +1,18 @@
 {
   "resource": "cavida_api_panel",
-  "version": "2.1.3",
+  "version": "2.2.0",
   "status": "stable",
   "kind": "web-application",
   "website": "https://cavida.store",
   "releases": [
+    {
+      "version": "2.2.0",
+      "changes": [
+        "Ask follow-up questions and revise FiveM resource drafts in AI Studio.",
+        "Pair a VPS or dedicated server and deliver an approved version to its Cavida inbox.",
+        "VNC workspace with fit, native size and fullscreen controls."
+      ]
+    },
     {
       "changes": [
         "Show hardware, traffic, network, installation, backup and activity in readable tables and cards.",
