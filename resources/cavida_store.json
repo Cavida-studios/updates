@@ -1,10 +1,17 @@
 {
   "resource": "cavida_store",
-  "version": "0.2.12",
+  "version": "0.2.13",
   "status": "stable",
   "kind": "web-application",
   "website": "https://tebex.cavida.store",
   "releases": [
+    {
+      "version": "0.2.13",
+      "changes": [
+        "Detach the root domain from the store and remove the root-to-store redirects.",
+        "Use the store subdomain directly for the Discord OAuth callback."
+      ]
+    },
     {
       "version": "0.2.12",
       "changes": [
