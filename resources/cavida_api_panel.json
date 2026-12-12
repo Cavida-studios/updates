@@ -10,7 +10,8 @@
       "changes": [
         "Vraag nieuwe en bestaande accounts om ontbrekende klantgegevens.",
         "Toon de verzendstatus van betaalverzoeken, betaalbewijzen en annuleringen.",
-        "Verwerk uitgaande e-mail op de VPS direct na beheeracties."
+        "Verwerk uitgaande e-mail op de VPS direct na beheeracties.",
+        "Draai het portaal en de database op de Cavida-VPS. Cloudflare verzorgt DNS en de HTTPS-tunnel."
       ]
     },
     {
