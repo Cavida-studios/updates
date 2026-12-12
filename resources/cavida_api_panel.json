@@ -1,10 +1,18 @@
 {
   "resource": "cavida_api_panel",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "status": "stable",
   "kind": "web-application",
   "website": "https://cavida.store",
   "releases": [
+    {
+      "version": "2.4.0",
+      "changes": [
+        "Billing document panel and payment PDFs via Resend.",
+        "Customer profiles with Dutch address verification.",
+        "Customer management, credit adjustments and discount codes."
+      ]
+    },
     {
       "version": "2.3.0",
       "changes": [
