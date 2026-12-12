@@ -1,10 +1,23 @@
 {
   "resource": "cavida_api_panel",
-  "version": "2.1.1",
+  "version": "2.1.3",
   "status": "stable",
   "kind": "web-application",
   "website": "https://cavida.store",
   "releases": [
+    {
+      "changes": [
+        "Show hardware, traffic, network, installation, backup and activity in readable tables and cards.",
+        "Present provider diagnostics as labelled fields."
+      ],
+      "version": "2.1.3"
+    },
+    {
+      "changes": [
+        "Wait for remote management activation before opening the console."
+      ],
+      "version": "2.1.2"
+    },
     {
       "changes": [
         "Open iLO with a fresh gateway ticket and link to temporary credentials in the ZAP customer panel."
