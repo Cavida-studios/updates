@@ -1,10 +1,18 @@
 {
   "resource": "cavida_store",
-  "version": "0.2.11",
+  "version": "0.2.12",
   "status": "stable",
   "kind": "web-application",
-  "website": "https://cavida.store",
+  "website": "https://tebex.cavida.store",
   "releases": [
+    {
+      "version": "0.2.12",
+      "changes": [
+        "Move the storefront, documentation, account pages and checkout to tebex.cavida.store.",
+        "Redirect existing page links and preserve the registered Discord callback through a secure code relay.",
+        "Point new product announcements to the store subdomain."
+      ]
+    },
     {
       "version": "0.2.11",
       "changes": [
