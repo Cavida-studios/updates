@@ -1,10 +1,16 @@
 {
   "resource": "cavida_api_panel",
-  "version": "2.5.0",
+  "version": "2.5.1",
   "status": "stable",
   "kind": "web-application",
   "website": "https://cavida.store",
   "releases": [
+    {
+      "version": "2.5.1",
+      "changes": [
+        "Show who started, stopped or restarted each server in its activity view."
+      ]
+    },
     {
       "version": "2.5.0",
       "changes": [
