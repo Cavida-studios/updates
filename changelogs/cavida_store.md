@@ -1,5 +1,11 @@
 # Cavida Store
 
+## 0.2.12
+
+- Move the storefront, documentation, account pages and checkout to tebex.cavida.store.
+- Redirect existing page links and preserve the registered Discord callback through a secure code relay.
+- Point new product announcements to the store subdomain.
+
 ## 0.2.11
 
 - Replace the storefront background and still image with a neutral Los Angeles skyline.
