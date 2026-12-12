@@ -1,10 +1,18 @@
 {
   "resource": "cavida_api_panel",
-  "version": "2.5.1",
+  "version": "2.5.2",
   "status": "stable",
   "kind": "web-application",
   "website": "https://cavida.store",
   "releases": [
+    {
+      "version": "2.5.2",
+      "changes": [
+        "Vraag nieuwe en bestaande accounts om ontbrekende klantgegevens.",
+        "Toon de verzendstatus van betaalverzoeken, betaalbewijzen en annuleringen.",
+        "Verwerk uitgaande e-mail op de VPS direct na beheeracties."
+      ]
+    },
     {
       "version": "2.5.1",
       "changes": [
