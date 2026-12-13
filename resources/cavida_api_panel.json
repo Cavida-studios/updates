@@ -1,10 +1,18 @@
 {
   "resource": "cavida_api_panel",
-  "version": "2.6.0",
+  "version": "2.7.0",
   "status": "stable",
   "kind": "web-application",
   "website": "https://cavida.store",
   "releases": [
+    {
+      "version": "2.7.0",
+      "changes": [
+        "Publiceer de Cavida Hosting-startpagina met VPS, dedicated servers en hostingadvies op offerte.",
+        "Ondersteun tien talen, lokale referentievaluta en AI-credits met 20% brutomarge op de modelkosten.",
+        "Schakel Discord-login in en open bestanden via de SFTP-bestandsmanager of WinSCP."
+      ]
+    },
     {
       "version": "2.6.0",
       "changes": [
