@@ -1,10 +1,17 @@
 {
   "resource": "cavida_api_panel",
-  "version": "2.9.3",
+  "version": "2.10.0",
   "status": "stable",
   "kind": "web-application",
   "website": "https://cavida.store",
   "releases": [
+    {
+      "changes": [
+        "Voeg terugkerende facturen, meerdere factuurregels, een voorbeeld-PDF en PayPal per klant toe.",
+        "Toon ZAP-grafieken, gedetailleerde beheeracties en recente logins."
+      ],
+      "version": "2.10.0"
+    },
     {
       "version": "2.9.3",
       "changes": [
