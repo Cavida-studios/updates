@@ -1,10 +1,16 @@
 {
   "resource": "cavida_api_panel",
-  "version": "2.8.3",
+  "version": "2.9.0",
   "status": "stable",
   "kind": "web-application",
   "website": "https://cavida.store",
   "releases": [
+    {
+      "changes": [
+        "Voeg privé-supporttickets en suggesties toe aan het Hosting-paneel. Beantwoord tickets en handel suggesties af vanuit Beheer."
+      ],
+      "version": "2.9.0"
+    },
     {
       "changes": [
         "Herstel de weergave van PDF-lettertypen, maak het btw-overzicht duidelijker en verbeter het contrast bij betaalcontrole."
