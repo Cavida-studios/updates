@@ -1,10 +1,16 @@
 {
   "resource": "cavida_api_panel",
-  "version": "2.14.0",
+  "version": "2.14.1",
   "status": "stable",
   "kind": "web-application",
   "website": "https://cavida.store",
   "releases": [
+    {
+      "version": "2.14.1",
+      "changes": [
+        "Herstel de bevestigingsstap voor AI-koppelingen en toon een herstelpagina wanneer de sessie is verlopen."
+      ]
+    },
     {
       "version": "2.14.0",
       "changes": [
