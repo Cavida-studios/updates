@@ -1,10 +1,16 @@
 {
   "resource": "cavida_api_panel",
-  "version": "2.12.0",
+  "version": "2.12.1",
   "status": "stable",
   "kind": "web-application",
   "website": "https://cavida.store",
   "releases": [
+    {
+      "version": "2.12.1",
+      "changes": [
+        "Meld klanten welke gegevens, bestanden of instellingen Beheer wijzigde en wie de wijziging uitvoerde."
+      ]
+    },
     {
       "changes": [
         "Verzamel meldingen in de bel in het klantpaneel.",
