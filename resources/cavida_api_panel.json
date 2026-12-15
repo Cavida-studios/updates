@@ -1,10 +1,16 @@
 {
   "resource": "cavida_api_panel",
-  "version": "2.14.1",
+  "version": "2.15.0",
   "status": "stable",
   "kind": "web-application",
   "website": "https://cavida.store",
   "releases": [
+    {
+      "version": "2.15.0",
+      "changes": [
+        "Koppel meerdere VPS-en en dedicated servers met een AI-verbinding. Beheer bestandstoegang en intrekken per server."
+      ]
+    },
     {
       "version": "2.14.1",
       "changes": [
