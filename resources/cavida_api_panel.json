@@ -1,10 +1,17 @@
 {
   "resource": "cavida_api_panel",
-  "version": "2.11.0",
+  "version": "2.12.0",
   "status": "stable",
   "kind": "web-application",
   "website": "https://cavida.store",
   "releases": [
+    {
+      "changes": [
+        "Verzamel meldingen in de bel in het klantpaneel.",
+        "Vraag bevestiging voor beheerinzage in klantdiensten en dossiers en informeer de klant."
+      ],
+      "version": "2.12.0"
+    },
     {
       "version": "2.11.0",
       "changes": [
