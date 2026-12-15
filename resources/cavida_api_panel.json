@@ -1,10 +1,17 @@
 {
   "resource": "cavida_api_panel",
-  "version": "2.10.0",
+  "version": "2.11.0",
   "status": "stable",
   "kind": "web-application",
   "website": "https://cavida.store",
   "releases": [
+    {
+      "version": "2.11.0",
+      "changes": [
+        "Beheer firewallregels, gamepoorten en applicaties vanuit het klantpaneel.",
+        "Verbind een eigen ChatGPT- of Claude-account om serverstatus en gedeelde bestanden op te vragen."
+      ]
+    },
     {
       "changes": [
         "Voeg terugkerende facturen, meerdere factuurregels, een voorbeeld-PDF en PayPal per klant toe.",
