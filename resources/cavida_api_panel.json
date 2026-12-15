@@ -1,10 +1,18 @@
 {
   "resource": "cavida_api_panel",
-  "version": "2.12.1",
+  "version": "2.13.0",
   "status": "stable",
   "kind": "web-application",
   "website": "https://cavida.store",
   "releases": [
+    {
+      "version": "2.13.0",
+      "changes": [
+        "Koppel ChatGPT of Claude rechtstreeks vanaf de serverkaart.",
+        "Vraag de status en metingen van je VPS of dedicated server op zonder een agent of geregistreerde applicatie.",
+        "Open een kant-en-klare eerste vraag over de gekoppelde server."
+      ]
+    },
     {
       "version": "2.12.1",
       "changes": [
