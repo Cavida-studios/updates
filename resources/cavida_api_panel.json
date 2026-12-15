@@ -1,10 +1,17 @@
 {
   "resource": "cavida_api_panel",
-  "version": "2.13.0",
+  "version": "2.14.0",
   "status": "stable",
   "kind": "web-application",
   "website": "https://cavida.store",
   "releases": [
+    {
+      "version": "2.14.0",
+      "changes": [
+        "Geef bestaande ChatGPT- en Claude-verbindingen lees- of schrijftoegang vanaf de SFTP-hoofdmap.",
+        "Sla wijzigingen op met controle op de actuele bestandsversie en registreer schrijfacties in het auditlog."
+      ]
+    },
     {
       "version": "2.13.0",
       "changes": [
