@@ -1,0 +1,13 @@
+{
+  "resource": "cavida_citylink",
+  "status": "testing",
+  "testingRelease": {
+    "version": "1.0.0",
+    "prerelease": true,
+    "changes": [
+      "Stadstijd en weer op de website.",
+      "Navigatie en sms vanaf de eigen bevestigde telefoon in FiveM."
+    ]
+  },
+  "releases": []
+}
