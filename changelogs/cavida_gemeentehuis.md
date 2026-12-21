@@ -1,3 +1,12 @@
+# Cavida Gemeentehuis 1.0.16 (Test)
+
+- Introduce an original responsive municipal interface with a distinct Cavida colour palette, typography, navigation and application icon.
+- Separate the home dashboard, vehicle insurance, finances, personal dossiers, service forms and staff work queue with focused data requests.
+- Display verified AV Dealerships policies without duplicate records, and accept optional municipal registration requests only for active policies.
+- Refresh public guidance, keep customised articles, and hide unavailable optional assistance from the main interface.
+
+Local SQL, desktop and phone browser workflows, AV bridge-parent handshake and central version-checker tests passed. Live AV Dealerships and FiveM validation pending.
+
 # Cavida Gemeentehuis 1.0.15 (Test)
 
 - Use AV Dealerships as the authoritative source for vehicle insurance status, policy details and renewal costs.
