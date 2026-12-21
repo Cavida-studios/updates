@@ -1,3 +1,13 @@
+# cavida_target 1.6.0 (Test Release)
+
+- Replace the connector, decorative borders and extra headers with a single menu sized to its actions. Show a short key prompt for a single action.
+- Open the eye on target acquisition and blink once when the pointer takes focus. Keep the eye still during selection and respect reduced motion.
+- Show one selection and its position in compact mode. Right-click expands the list with the current selection intact.
+- Hide proximity markers while the menu is open and restore the latest projected positions when aiming away.
+- Honor the first pointer movement even with zero reported movement and keep search results usable when only one action remains.
+
+Chromium layout, animation and interaction checks, Lua simulations and isolated MariaDB settings checks passed. FiveM in-game validation remains pending.
+
 # cavida_target 1.5.0 (Test Release)
 
 - Introduce an eye reticle, a linked selection indicator and two HUD layouts. Set the screen side, compact mode and scale from 85% to 135% in Cavida Beheer.
