@@ -1,3 +1,12 @@
+# Cavida Gemeentehuis 1.0.13 (Test)
+
+- Restore the global ox_lib radial menu entry using the Cavida Bridge direct app host.
+- Register personal and company property tax assessments through the municipal AddTax export.
+- Pay municipal assessments from AK47 Banking accounts, settle the city treasury, and display authenticated credit score, card, loan and tax summaries.
+- Retain the AV Laptop and GKS Phone app hosts.
+
+Local checks passed. Live FiveM and AK47 Banking validation pending.
+
 # Cavida Gemeentehuis 1.0.0
 
 - Add the municipal service desk and public guide to Cavida Desktop.

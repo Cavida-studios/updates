@@ -14,5 +14,15 @@
         "Migrate municipal records and eligible legacy messages without discarding source records."
       ]
     }
-  ]
+  ],
+  "testingRelease": {
+    "version": "1.0.13",
+    "prerelease": true,
+    "changes": [
+      "Restore the global ox_lib radial menu entry using the Cavida Bridge direct app host.",
+      "Register personal and company property tax assessments through the municipal AddTax export.",
+      "Pay municipal assessments from AK47 Banking accounts, settle the city treasury, and display authenticated credit score, card, loan and tax summaries.",
+      "Retain the AV Laptop and GKS Phone app hosts."
+    ]
+  }
 }
