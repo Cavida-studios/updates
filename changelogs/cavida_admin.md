@@ -1,3 +1,14 @@
+# Cavida Admin 1.25.1
+
+Test release for FiveM validation. Requires cavida_bridge 1.13.5 or later.
+
+- Initialize central settings from the existing server entry point so a stale 1.24.0 manifest cannot skip the settings module.
+- Retry delayed SQL connections and bridge startup, and check staff access before opening the free camera.
+- Wait briefly for dashboard reads and phone access without queuing writes during startup.
+- Add the console-only cavida_admin_status command to report the loaded manifest, server code, database and settings state.
+
+Install the complete resource including fxmanifest.lua. Run `refresh` and `ensure cavida_admin`, then verify both versions and startup state with `cavida_admin_status`.
+
 # Cavida Admin 1.25.0
 
 Test release for FiveM validation. Requires cavida_bridge 1.13.5 or later.

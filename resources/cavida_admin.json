@@ -4,17 +4,14 @@
   "download": "https://portal.cfx.re/assets/granted-assets",
   "releases": [],
   "testingRelease": {
-    "version": "1.25.0",
-    "tag": "v1.25.0",
+    "version": "1.25.1",
+    "tag": "v1.25.1",
     "prerelease": true,
     "changes": [
-      "Bring urgent, unassigned and personal tickets, team chat and duty status together in a compact workspace.",
-      "Add exact number filters, keyboard search and paginated phone lists. Preserve drafts and reject stale responses when navigation or permissions change.",
-      "Group nearby players on the live map and keep the selected player in focus when returning from a profile.",
-      "Reduce free camera projection work, limit overlapping labels and recheck targets before moving or removing vehicles.",
-      "Batch presence writes, separate staff suggestions from permission checks and prevent repeated console diagnostics from filling the live feed.",
-      "Protect ticket transfers and refund records against conflicting changes and use a consistent time zone for staff shifts.",
-      "Move server options to Cavida Beheer, retain existing settings during migration and register again after bridge or laptop restarts."
+      "Initialize central settings from the existing server entry point so a stale 1.24.0 manifest cannot skip the settings module.",
+      "Retry delayed SQL connections and bridge startup, and check staff access before opening the free camera.",
+      "Wait briefly for dashboard reads and phone access without queuing writes during startup.",
+      "Add the console-only cavida_admin_status command to report the loaded manifest, server code, database and settings state."
     ]
   }
 }
