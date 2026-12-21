@@ -1,3 +1,13 @@
+# cavida_target 1.3.1 (Test Release)
+
+- Keep legacy CheckEntity interactions attached to the entity under the current aim and correct the installation documentation encoding.
+- Make E, left-click and vehicle-context controls select the same action shown on screen, with stable option identities and focus-safe dispatch.
+- Reduce option evaluation, world-pool scans and NUI traffic, and simplify proximity markers and action rows.
+- Audit the ox_target, qb-target and qtarget public export contracts, add bt-target aliases, and correct legacy entities, bones, zones, filters, callbacks and event payloads.
+- Use Cavida Bridge for framework and inventory selection, add network entity cleanup and preserve centrally managed settings.
+
+Local Lua runtime simulation and Chromium NUI checks passed. FiveM in-game validation remains pending.
+
 # cavida_target 1.2.6
 
 - Besturingsexports zijn beschikbaar tijdens de opstart. De interactielus wacht op de gereedmelding.
