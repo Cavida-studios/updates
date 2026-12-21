@@ -89,14 +89,13 @@
     }
   ],
   "testingRelease": {
-    "version": "1.3.1",
+    "version": "1.4.0",
     "prerelease": true,
     "changes": [
-      "Keep legacy CheckEntity interactions attached to the entity under the current aim and correct the installation documentation encoding.",
-      "Make E, left-click and vehicle-context controls select the same action shown on screen, with stable option identities and focus-safe dispatch.",
-      "Reduce option evaluation, world-pool scans and NUI traffic, and simplify proximity markers and action rows.",
-      "Audit the ox_target, qb-target and qtarget public export contracts, add bt-target aliases, and correct legacy entities, bones, zones, filters, callbacks and event payloads.",
-      "Use Cavida Bridge for framework and inventory selection, add network entity cleanup and preserve centrally managed settings."
+      "Redesign the interaction menu with a diamond reticle, a line to the active row, a single E keycap and 44 local vector icons.",
+      "Keep the highlighted action and E in sync across mouse, wheel, Tab and arrow input. Support clicking the reticle after taking mouse focus.",
+      "Clear stale actions in empty menus and reject delayed selection, back and close requests after a menu or focus change.",
+      "Skip unchanged marker messages, reuse action rows and marker elements, and respect reduced motion and centrally managed accent colors."
     ]
   }
 }

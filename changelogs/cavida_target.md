@@ -1,3 +1,12 @@
+# cavida_target 1.4.0 (Test Release)
+
+- Redesign the interaction menu with a diamond reticle, a line to the active row, a single E keycap and 44 local vector icons.
+- Keep the highlighted action and E in sync across mouse, wheel, Tab and arrow input. Support clicking the reticle after taking mouse focus.
+- Clear stale actions in empty menus and reject delayed selection, back and close requests after a menu or focus change.
+- Skip unchanged marker messages, reuse action rows and marker elements, and respect reduced motion and centrally managed accent colors.
+
+Local Chromium checks, Lua 5.4 simulations and isolated MariaDB settings tests passed. FiveM in-game validation remains pending.
+
 # cavida_target 1.3.1 (Test Release)
 
 - Keep legacy CheckEntity interactions attached to the entity under the current aim and correct the installation documentation encoding.
