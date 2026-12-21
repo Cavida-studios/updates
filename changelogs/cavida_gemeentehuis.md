@@ -1,3 +1,12 @@
+# Cavida Gemeentehuis 1.0.17 (Test)
+
+- Add a dedicated housing page backed by VMS Housing ownership, rental and permitted billing data.
+- Open the native VMS marketplace and property management menus through authenticated municipal app actions.
+- Verify registered housing addresses against VMS at submission and staff approval while preserving existing municipal records.
+- Support VMS property and agency tax rules through the existing municipal payment system and retain the AddTax export.
+
+Local SQL, VMS export contract, responsive browser workflows, native menu route and central version-checker tests passed. Live VMS Housing and FiveM validation pending.
+
 # Cavida Gemeentehuis 1.0.16 (Test)
 
 - Introduce an original responsive municipal interface with a distinct Cavida colour palette, typography, navigation and application icon.

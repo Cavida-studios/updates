@@ -16,13 +16,13 @@
     }
   ],
   "testingRelease": {
-    "version": "1.0.16",
+    "version": "1.0.17",
     "prerelease": true,
     "changes": [
-      "Introduce an original responsive municipal interface with a distinct Cavida colour palette, typography, navigation and application icon.",
-      "Separate the home dashboard, vehicle insurance, finances, personal dossiers, service forms and staff work queue with focused data requests.",
-      "Display verified AV Dealerships policies without duplicate records, and accept optional municipal registration requests only for active policies.",
-      "Refresh public guidance, keep customised articles, and hide unavailable optional assistance from the main interface."
+      "Add a dedicated housing page backed by VMS Housing ownership, rental and permitted billing data.",
+      "Open the native VMS marketplace and property management menus through authenticated municipal app actions.",
+      "Verify registered housing addresses against VMS at submission and staff approval while preserving existing municipal records.",
+      "Support VMS property and agency tax rules through the existing municipal payment system and retain the AddTax export."
     ]
   }
 }
