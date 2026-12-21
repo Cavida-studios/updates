@@ -16,12 +16,12 @@
     }
   ],
   "testingRelease": {
-    "version": "1.0.14",
+    "version": "1.0.15",
     "prerelease": true,
     "changes": [
-      "Open the municipality directly from the ox_lib radial menu using its own acknowledged NUI window.",
-      "Isolate direct, phone and Desktop sessions and release NUI focus when closing or restarting the resource.",
-      "Preserve the tax, banking, insurance and municipal workflows introduced in earlier versions."
+      "Use AV Dealerships as the authoritative source for vehicle insurance status, policy details and renewal costs.",
+      "Verify active coverage and current vehicle ownership before automatically or manually approving a municipal insurance request.",
+      "Show live AV policy status in the vehicle overview and preserve existing municipal applications and notifications."
     ]
   }
 }

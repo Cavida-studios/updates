@@ -1,3 +1,11 @@
+# Cavida Gemeentehuis 1.0.15 (Test)
+
+- Use AV Dealerships as the authoritative source for vehicle insurance status, policy details and renewal costs.
+- Verify active coverage and current vehicle ownership before automatically or manually approving a municipal insurance request.
+- Show live AV policy status in the vehicle overview and preserve existing municipal applications and notifications.
+
+Local SQL, callback, browser and central version-checker tests passed. Live AV Dealerships and FiveM validation pending.
+
 # Cavida Gemeentehuis 1.0.14 (Test)
 
 - Open the municipality directly from the ox_lib radial menu using its own acknowledged NUI window.
