@@ -89,13 +89,14 @@
     }
   ],
   "testingRelease": {
-    "version": "1.4.0",
+    "version": "1.5.0",
     "prerelease": true,
     "changes": [
-      "Redesign the interaction menu with a diamond reticle, a line to the active row, a single E keycap and 44 local vector icons.",
-      "Keep the highlighted action and E in sync across mouse, wheel, Tab and arrow input. Support clicking the reticle after taking mouse focus.",
-      "Clear stale actions in empty menus and reject delayed selection, back and close requests after a menu or focus change.",
-      "Skip unchanged marker messages, reuse action rows and marker elements, and respect reduced motion and centrally managed accent colors."
+      "Introduce an eye reticle, a linked selection indicator and two HUD layouts. Set the screen side, compact mode and scale from 85% to 135% in Cavida Beheer.",
+      "Search action labels and descriptions with mouse focus. Restore the selected action when leaving search or returning from nested menus.",
+      "Recover native controls after NUI focus loss and reject stale callbacks or actions removed during a pending interaction check.",
+      "Reuse visible options and send only the new selection and menu revision when scrolling through an unchanged list.",
+      "Expand the local library to 108 vector icons with 657 recognized names and support custom reticle icons via targeticon or targetIcon."
     ]
   }
 }

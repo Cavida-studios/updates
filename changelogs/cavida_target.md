@@ -1,3 +1,13 @@
+# cavida_target 1.5.0 (Test Release)
+
+- Introduce an eye reticle, a linked selection indicator and two HUD layouts. Set the screen side, compact mode and scale from 85% to 135% in Cavida Beheer.
+- Search action labels and descriptions with mouse focus. Restore the selected action when leaving search or returning from nested menus.
+- Recover native controls after NUI focus loss and reject stale callbacks or actions removed during a pending interaction check.
+- Reuse visible options and send only the new selection and menu revision when scrolling through an unchanged list.
+- Expand the local library to 108 vector icons with 657 recognized names and support custom reticle icons via targeticon or targetIcon.
+
+Local checks passed in Chromium, Lua 5.4 and an isolated MariaDB instance, including settings migration and an end-to-end NUI simulation. FiveM in-game validation remains pending.
+
 # cavida_target 1.4.0 (Test Release)
 
 - Redesign the interaction menu with a diamond reticle, a line to the active row, a single E keycap and 44 local vector icons.
