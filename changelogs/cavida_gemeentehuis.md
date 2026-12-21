@@ -1,3 +1,11 @@
+# Cavida Gemeentehuis 1.0.14 (Test)
+
+- Open the municipality directly from the ox_lib radial menu using its own acknowledged NUI window.
+- Isolate direct, phone and Desktop sessions and release NUI focus when closing or restarting the resource.
+- Preserve the tax, banking, insurance and municipal workflows introduced in earlier versions.
+
+Local checks passed. Live FiveM and AK47 Banking validation pending.
+
 # Cavida Gemeentehuis 1.0.13 (Test)
 
 - Restore the global ox_lib radial menu entry using the Cavida Bridge direct app host.
