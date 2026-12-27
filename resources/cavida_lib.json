@@ -1,0 +1,19 @@
+{
+  "resource": "cavida_lib",
+  "status": "testing",
+  "download": "https://portal.cfx.re/assets/granted-assets",
+  "releases": [],
+  "testingRelease": {
+    "version": "3.43.14",
+    "tag": "v3.43.14",
+    "changes": [
+      "Fix input dialogs that stopped rendering when a field had no label. Use its placeholder or field number instead.",
+      "Preserve field order and validation, handle empty option lists and cancel invalid dialogs without trapping focus.",
+      "Ignore malformed radial menu updates and keep the active menu usable.",
+      "Register interface settings in Cavida Beheer and use the framework selected by Cavida Bridge.",
+      "Store language and notification preferences in SQL, preserve legacy values and reject stale saves.",
+      "Remove development commands and preview code from the installed resource."
+    ],
+    "prerelease": true
+  }
+}
