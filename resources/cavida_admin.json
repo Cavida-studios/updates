@@ -4,14 +4,14 @@
   "download": "https://portal.cfx.re/assets/granted-assets",
   "releases": [],
   "testingRelease": {
-    "version": "1.25.1",
-    "tag": "v1.25.1",
-    "prerelease": true,
+    "version": "1.27.0",
+    "tag": "v1.27.0",
     "changes": [
-      "Initialize central settings from the existing server entry point so a stale 1.24.0 manifest cannot skip the settings module.",
-      "Retry delayed SQL connections and bridge startup, and check staff access before opening the free camera.",
-      "Wait briefly for dashboard reads and phone access without queuing writes during startup.",
-      "Add the console-only cavida_admin_status command to report the loaded manifest, server code, database and settings state."
-    ]
+      "Add confirmed inventory clearing and owner-only item grants for online players.",
+      "Manage jobs, grades and duty status through AV Multijob with separate staff permissions.",
+      "Show VIP status and token balances and restrict AV VIP changes to the owner.",
+      "Record player actions in SQL and migrate administration settings to Cavida Beheer."
+    ],
+    "prerelease": true
   }
 }

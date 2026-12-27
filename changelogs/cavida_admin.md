@@ -1,3 +1,14 @@
+# Cavida Admin 1.27.0
+
+Test release for FiveM validation. Requires cavida_bridge 1.13.5 or later.
+
+- Add confirmed inventory clearing and owner-only item grants for online players.
+- Manage jobs, grades and duty status through AV Multijob with separate staff permissions.
+- Show VIP status and token balances and restrict AV VIP changes to the owner.
+- Record player actions in SQL and migrate administration settings to Cavida Beheer.
+
+Install the complete resource and verify startup with cavida_admin_status. Check the linked inventory, job and VIP resources in game.
+
 # Cavida Admin 1.25.1
 
 Test release for FiveM validation. Requires cavida_bridge 1.13.5 or later.
