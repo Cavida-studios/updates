@@ -1,0 +1,17 @@
+{
+  "resource": "cavida_radio",
+  "status": "testing",
+  "download": "https://portal.cfx.re/assets/granted-assets",
+  "releases": [],
+  "testingRelease": {
+    "version": "1.8.0",
+    "tag": "v1.8.0",
+    "changes": [
+      "Add an unassigned FiveM push-to-talk binding. Hold the chosen key to transmit on the current channel without opening the handset or holding F7.",
+      "Keep the side button available and prevent one input from stopping another input or emergency voice.",
+      "Register updates and administrator settings with Cavida Bridge 1.13.5. Manage radio settings and dispatch locations in Cavida Beheer.",
+      "Store character preferences, unit settings, the audit log and recordings in SQL. Preserve legacy files and local values during migration."
+    ],
+    "prerelease": true
+  }
+}
