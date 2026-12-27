@@ -1,3 +1,14 @@
+# Cavida Admin 1.28.0
+
+Test release for FiveM validation. Requires cavida_bridge 1.13.5 or later.
+
+- Open the selected player’s native NextGen inventory in inspection mode with a separate staff permission.
+- Choose jobs and grades from the framework catalog and display the active job and duty status.
+- Show character names and Discord portraits on the online roster with initials as a fallback.
+- Keep the online count consistent with the displayed roster.
+
+Install the complete resource and verify the native inspection panel with the installed NextGen version.
+
 # Cavida Admin 1.27.0
 
 Test release for FiveM validation. Requires cavida_bridge 1.13.5 or later.

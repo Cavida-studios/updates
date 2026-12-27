@@ -4,13 +4,13 @@
   "download": "https://portal.cfx.re/assets/granted-assets",
   "releases": [],
   "testingRelease": {
-    "version": "1.27.0",
-    "tag": "v1.27.0",
+    "version": "1.28.0",
+    "tag": "v1.28.0",
     "changes": [
-      "Add confirmed inventory clearing and owner-only item grants for online players.",
-      "Manage jobs, grades and duty status through AV Multijob with separate staff permissions.",
-      "Show VIP status and token balances and restrict AV VIP changes to the owner.",
-      "Record player actions in SQL and migrate administration settings to Cavida Beheer."
+      "Open the selected player’s native NextGen inventory in inspection mode with a separate staff permission.",
+      "Choose jobs and grades from the framework catalog and display the active job and duty status.",
+      "Show character names and Discord portraits on the online roster with initials as a fallback.",
+      "Keep the online count consistent with the displayed roster."
     ],
     "prerelease": true
   }
