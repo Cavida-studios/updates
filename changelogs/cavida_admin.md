@@ -1,3 +1,14 @@
+# Cavida Admin 1.29.0
+
+Test release for FiveM validation. Requires cavida_bridge 1.13.5 or later.
+
+- Inspect a player’s inventory directly from the online roster and resume the same screen when the inventory closes.
+- Search players by job or character name and see character portraits and job labels in the roster.
+- Browse assigned and available jobs side by side with grade and duty controls.
+- Show job, VIP and case shortcuts in the player profile and suggest inventory items by name for the owner.
+
+Install the complete resource and verify inventory focus and job changes in game.
+
 # Cavida Admin 1.28.0
 
 Test release for FiveM validation. Requires cavida_bridge 1.13.5 or later.

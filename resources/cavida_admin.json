@@ -4,13 +4,13 @@
   "download": "https://portal.cfx.re/assets/granted-assets",
   "releases": [],
   "testingRelease": {
-    "version": "1.28.0",
-    "tag": "v1.28.0",
+    "version": "1.29.0",
+    "tag": "v1.29.0",
     "changes": [
-      "Open the selected player’s native NextGen inventory in inspection mode with a separate staff permission.",
-      "Choose jobs and grades from the framework catalog and display the active job and duty status.",
-      "Show character names and Discord portraits on the online roster with initials as a fallback.",
-      "Keep the online count consistent with the displayed roster."
+      "Inspect a player’s inventory directly from the online roster and resume the same screen when the inventory closes.",
+      "Search players by job or character name and see character portraits and job labels in the roster.",
+      "Browse assigned and available jobs side by side with grade and duty controls.",
+      "Show job, VIP and case shortcuts in the player profile and suggest inventory items by name for the owner."
     ],
     "prerelease": true
   }
