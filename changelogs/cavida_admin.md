@@ -1,3 +1,13 @@
+# Cavida Admin 1.30.0
+
+Test release for FiveM validation. Requires cavida_bridge 1.13.5 or later.
+
+- Remove an individual item or a full stack from a selected inventory slot.
+- Check the player, slot, quantity and item metadata before removal and refresh changed selections.
+- Add the separate staff permission for item removal and record the slot and quantity in the SQL audit log.
+
+Install the complete resource and verify slot removal with the installed inventory provider.
+
 # Cavida Admin 1.29.0
 
 Test release for FiveM validation. Requires cavida_bridge 1.13.5 or later.
