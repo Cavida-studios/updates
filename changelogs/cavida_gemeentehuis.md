@@ -1,3 +1,11 @@
+# Cavida Gemeentehuis 2.0.2 (Test)
+
+- Read the municipal settings revision separately so a missing first export value cannot abort a fresh installation.
+- Verify stored settings against the SQL revision and audit history, including when an export returns only the payload.
+- Report the failing startup stage with a safe diagnostic code and keep existing settings intact on invalid or conflicting reads.
+
+Local startup, MariaDB migration, restart, permission and central version checks passed. FiveM export transport was simulated. Live server validation is pending.
+
 # Cavida Gemeentehuis 2.0.1 (Test)
 
 - Track salary withdrawals by unique bank reference and hold uncertain credits or tax debits for reconciliation.
