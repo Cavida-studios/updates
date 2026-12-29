@@ -16,14 +16,13 @@
     }
   ],
   "testingRelease": {
-    "version": "1.2.0",
+    "version": "1.3.0",
     "prerelease": true,
     "changes": [
-      "Run municipal services on GKS Phone and AV Laptop without requiring the Cavida Desktop or its management app.",
-      "Add an independent in-game administrator menu for staff access, email, budgets, public articles, services and the payroll clerk.",
-      "Let administrators place the payroll clerk at their current server-verified position or enter coordinates manually.",
-      "Import existing municipal settings once, preserve the original records and save revisions and audit entries together in SQL.",
-      "Show archived municipal messages to the owning character on the phone and keep staff actions exclusive to AV Laptop."
+      "Provide the full municipal staff workspace without a laptop when AV Laptop is offline.",
+      "Switch automatically to the AV Laptop app when available, hide the standalone command and reject stale sessions on the server.",
+      "Allow verified employees to work at the municipal counter while AV Laptop is running without Custom Apps.",
+      "Replace both rows of staff navigation buttons with a grouped category dropdown, pending case counts and keyboard navigation."
     ]
   }
 }

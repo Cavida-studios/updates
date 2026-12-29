@@ -1,3 +1,12 @@
+# Cavida Gemeentehuis 1.3.0 (Test)
+
+- Provide the full municipal staff workspace without a laptop when AV Laptop is offline.
+- Switch automatically to the AV Laptop app when available, hide the standalone command and reject stale sessions on the server.
+- Allow verified employees to work at the municipal counter while AV Laptop is running without Custom Apps.
+- Replace both rows of staff navigation buttons with a grouped category dropdown, pending case counts and keyboard navigation.
+
+Local Lua, MariaDB, Chromium and central version-checker tests passed with simulated external providers. Live FiveM and provider validation is pending.
+
 # Cavida Gemeentehuis 1.2.0 (Test)
 
 - Run municipal services on GKS Phone and AV Laptop without requiring the Cavida Desktop or its management app.
