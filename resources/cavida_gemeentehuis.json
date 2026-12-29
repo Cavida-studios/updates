@@ -16,14 +16,11 @@
     }
   ],
   "testingRelease": {
-    "version": "1.1.0",
+    "version": "1.1.1",
     "prerelease": true,
     "changes": [
-      "Remove the radial menu and restrict salary collection to a server-verified municipal clerk with phone GPS directions.",
-      "Integrate business plans, drafts, team invitations, amendments and registration decisions into the resident portal.",
-      "Add a job-restricted AV Laptop workspace for municipal requests, civil records, addresses and appointments.",
-      "Show AK47 Banking tax debt and selected budgets alongside the business register, inspections, court preparation and optional development tasks.",
-      "Store decisions and delivery jobs together in SQL and notify staff through AV Mail and residents through GKS Phone."
+      "Use the municipal AV Mail inbox and a separate sender by default for new installations and upgrades without saved mail settings.",
+      "Document domain ownership, mailbox access and pending delivery for existing installations."
     ]
   }
 }

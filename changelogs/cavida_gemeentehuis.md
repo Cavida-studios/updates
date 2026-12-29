@@ -1,3 +1,10 @@
+# Cavida Gemeentehuis 1.1.1 (Test)
+
+- Use the municipal AV Mail inbox and a separate sender by default for new installations and upgrades without saved mail settings.
+- Document domain ownership, mailbox access and pending delivery for existing installations.
+
+Local Lua, MariaDB, Chromium and central version-checker tests passed with simulated external providers. Live FiveM and provider validation is pending.
+
 # Cavida Gemeentehuis 1.1.0 (Test)
 
 - Remove the radial menu and restrict salary collection to a server-verified municipal clerk with phone GPS directions.
