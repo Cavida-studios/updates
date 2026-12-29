@@ -1,3 +1,16 @@
+# Cavida Gemeentehuis 2.0.1 (Test)
+
+- Track salary withdrawals by unique bank reference and hold uncertain credits or tax debits for reconciliation.
+- Bind deferred payroll to the intended character and support optional GKS payslips with an in-game fallback.
+- Recheck recipients, banking availability, business access and grant eligibility before financial operations.
+- Clear stale AV Laptop and GKS Phone sessions, restore input focus and recheck permissions after resource or character changes.
+- Validate Kartik MDT responses, dossier replies, attachment access and delayed reminders before delivery.
+- Recheck VMS addresses, vehicle ownership and AV policy numbers before approving requests or sending policy confirmations.
+- Fix counter eligibility, nearby document sharing and task updates. Accept Dutch form text up to the stated character limits.
+- Use only the dedicated server credential for the optional municipal AI guide.
+
+Local tests passed with Lua, MariaDB, Chromium and the central version checker. Live FiveM and external provider checks are pending. Grant payments are disabled by default.
+
 # Cavida Gemeentehuis 2.0.0 (Test)
 
 - Add a personal dashboard with cross-category search, task and reply filters, notices, saved shortcuts and a dark theme.
