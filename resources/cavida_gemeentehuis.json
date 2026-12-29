@@ -16,11 +16,14 @@
     }
   ],
   "testingRelease": {
-    "version": "1.1.1",
+    "version": "1.2.0",
     "prerelease": true,
     "changes": [
-      "Use the municipal AV Mail inbox and a separate sender by default for new installations and upgrades without saved mail settings.",
-      "Document domain ownership, mailbox access and pending delivery for existing installations."
+      "Run municipal services on GKS Phone and AV Laptop without requiring the Cavida Desktop or its management app.",
+      "Add an independent in-game administrator menu for staff access, email, budgets, public articles, services and the payroll clerk.",
+      "Let administrators place the payroll clerk at their current server-verified position or enter coordinates manually.",
+      "Import existing municipal settings once, preserve the original records and save revisions and audit entries together in SQL.",
+      "Show archived municipal messages to the owning character on the phone and keep staff actions exclusive to AV Laptop."
     ]
   }
 }

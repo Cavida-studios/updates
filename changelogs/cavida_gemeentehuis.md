@@ -1,3 +1,13 @@
+# Cavida Gemeentehuis 1.2.0 (Test)
+
+- Run municipal services on GKS Phone and AV Laptop without requiring the Cavida Desktop or its management app.
+- Add an independent in-game administrator menu for staff access, email, budgets, public articles, services and the payroll clerk.
+- Let administrators place the payroll clerk at their current server-verified position or enter coordinates manually.
+- Import existing municipal settings once, preserve the original records and save revisions and audit entries together in SQL.
+- Show archived municipal messages to the owning character on the phone and keep staff actions exclusive to AV Laptop.
+
+Local Lua, MariaDB, Chromium and central version-checker tests passed with simulated external providers. Live FiveM and provider validation is pending.
+
 # Cavida Gemeentehuis 1.1.1 (Test)
 
 - Use the municipal AV Mail inbox and a separate sender by default for new installations and upgrades without saved mail settings.
