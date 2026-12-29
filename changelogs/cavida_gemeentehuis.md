@@ -1,3 +1,13 @@
+# Cavida Gemeentehuis 1.1.0 (Test)
+
+- Remove the radial menu and restrict salary collection to a server-verified municipal clerk with phone GPS directions.
+- Integrate business plans, drafts, team invitations, amendments and registration decisions into the resident portal.
+- Add a job-restricted AV Laptop workspace for municipal requests, civil records, addresses and appointments.
+- Show AK47 Banking tax debt and selected budgets alongside the business register, inspections, court preparation and optional development tasks.
+- Store decisions and delivery jobs together in SQL and notify staff through AV Mail and residents through GKS Phone.
+
+Local Lua, MariaDB, Chromium and central version-checker tests passed with simulated external providers. Live FiveM and provider validation is pending.
+
 # Cavida Gemeentehuis 1.0.17 (Test)
 
 - Add a dedicated housing page backed by VMS Housing ownership, rental and permitted billing data.

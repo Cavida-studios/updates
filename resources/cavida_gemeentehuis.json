@@ -16,13 +16,14 @@
     }
   ],
   "testingRelease": {
-    "version": "1.0.17",
+    "version": "1.1.0",
     "prerelease": true,
     "changes": [
-      "Add a dedicated housing page backed by VMS Housing ownership, rental and permitted billing data.",
-      "Open the native VMS marketplace and property management menus through authenticated municipal app actions.",
-      "Verify registered housing addresses against VMS at submission and staff approval while preserving existing municipal records.",
-      "Support VMS property and agency tax rules through the existing municipal payment system and retain the AddTax export."
+      "Remove the radial menu and restrict salary collection to a server-verified municipal clerk with phone GPS directions.",
+      "Integrate business plans, drafts, team invitations, amendments and registration decisions into the resident portal.",
+      "Add a job-restricted AV Laptop workspace for municipal requests, civil records, addresses and appointments.",
+      "Show AK47 Banking tax debt and selected budgets alongside the business register, inspections, court preparation and optional development tasks.",
+      "Store decisions and delivery jobs together in SQL and notify staff through AV Mail and residents through GKS Phone."
     ]
   }
 }
