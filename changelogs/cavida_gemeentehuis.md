@@ -1,3 +1,17 @@
+# Cavida Gemeentehuis 2.0.0 (Test)
+
+- Add a personal dashboard with cross-category search, task and reply filters, notices, saved shortcuts and a dark theme.
+- Configure access by job grade and validate each staff action and dossier category on the server.
+- Assign cases, record deadlines and priorities, and send recurring reminders for overdue work.
+- Add private notes, two-way case messages, text attachments, reply templates and separate AV Mail and GKS notifications.
+- Read names and contact details from Kartik MDT v2 when available and limit municipal history to authorized sections.
+- Manage business registrations, permits, suspensions, warnings and linked inspections. Share approved documents with a nearby player.
+- Add counter hours, numbered tickets and staff calls while keeping salary collection available at the clerk.
+- Report monthly tax and grant activity, accept payment deferral requests and support optional two-person grant payments with a separate case reviewer.
+- Capture server-verified coordinates for development tasks and preserve settings and municipal records on upgrade.
+
+Local tests passed with Lua, MariaDB, Chromium and the central version checker. Live FiveM and external provider checks are pending. Grant payments are disabled by default.
+
 # Cavida Gemeentehuis 1.3.0 (Test)
 
 - Provide the full municipal staff workspace without a laptop when AV Laptop is offline.
